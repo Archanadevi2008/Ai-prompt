@@ -1,0 +1,224 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f4ff;
+    color: #25264a;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #5145cd, #8275ed);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* Main Container */
+.container {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+/* Sections */
+.form-section,
+.output-section,
+.reference-section {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+h2 {
+    color: #5145cd;
+    margin-bottom: 8px;
+}
+
+.description {
+    color: #777;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+/* Input Fields */
+label {
+    display: block;
+    font-weight: bold;
+    margin: 15px 0 7px;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d7d7e8;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+    outline: none;
+    background: #fafaff;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #6256d9;
+    box-shadow: 0 0 5px rgba(98,86,217,0.2);
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+button {
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#generateBtn {
+    background: #5145cd;
+    color: white;
+    flex: 1;
+}
+
+#generateBtn:hover {
+    background: #392fa5;
+    transform: translateY(-2px);
+}
+
+.clear-btn {
+    background: #ffe5e5;
+    color: #d33;
+}
+
+.clear-btn:hover {
+    background: #ffd0d0;
+}
+
+/* Output Box */
+.output-box {
+    background: #f5f4ff;
+    border: 2px dashed #8b80e8;
+    border-radius: 10px;
+    padding: 20px;
+    min-height: 180px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.copy-btn {
+    background: #168b67;
+    color: white;
+}
+
+.copy-btn:hover {
+    background: #087451;
+}
+
+#message {
+    margin-top: 10px;
+    color: #168b67;
+    font-size: 14px;
+}
+
+/* Reference Cards */
+.reference-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.reference-card {
+    background: #f5f4ff;
+    padding: 18px;
+    border-radius: 10px;
+    border-left: 4px solid #6256d9;
+}
+
+.reference-card h3 {
+    color: #5145cd;
+    margin-bottom: 5px;
+}
+
+.reference-card p {
+    font-size: 14px;
+}
+
+.reference-card small {
+    color: #777;
+}
+
+/* Footer */
+footer {
+    background: #25264a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .container {
+        padding: 0 12px;
+        margin: 20px auto;
+    }
+
+    .form-section,
+    .output-section,
+    .reference-section {
+        padding: 18px;
+    }
+
+    .reference-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}

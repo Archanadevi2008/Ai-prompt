@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Prompt Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>✨ AI Prompt Generator</h1>
+        <p>Create smarter prompts. Get better AI responses.</p>
+    </header>
+
+    <main class="container">
+
+        <section class="form-section">
+            <h2>Build Your Prompt</h2>
+            <p class="description">
+                Fill in the details below to create an effective AI prompt.
+            </p>
+
+            <label for="role">1. Role</label>
+            <input type="text" id="role"
+                placeholder="Example: Act as a college teacher">
+
+            <label for="task">2. Task</label>
+            <textarea id="task" rows="3"
+                placeholder="What do you want the AI to do?"></textarea>
+
+            <label for="context">3. Context</label>
+            <textarea id="context" rows="3"
+                placeholder="Provide background information..."></textarea>
+
+            <label for="constraints">4. Constraints</label>
+            <textarea id="constraints" rows="3"
+                placeholder="Example: Use simple English, under 200 words..."></textarea>
+
+            <label for="format">5. Output Format</label>
+            <select id="format">
+                <option value="">Select output format</option>
+                <option value="Paragraph">Paragraph</option>
+                <option value="Bullet Points">Bullet Points</option>
+                <option value="Numbered List">Numbered List</option>
+                <option value="Table">Table</option>
+                <option value="JSON">JSON</option>
+                <option value="Markdown">Markdown</option>
+                <option value="Step-by-step Guide">Step-by-step Guide</option>
+            </select>
+
+            <div class="buttons">
+                <button id="generateBtn">✨ Generate Prompt</button>
+                <button id="clearBtn" class="clear-btn">Clear</button>
+            </div>
+        </section>
+
+        <section class="output-section">
+            <h2>Generated Prompt</h2>
+            <p class="description">
+                Your effective AI prompt will appear here.
+            </p>
+
+            <div id="output" class="output-box">
+                Your generated prompt will appear here...
+            </div>
+
+            <button id="copyBtn" class="copy-btn">
+                📋 Copy Prompt
+            </button>
+
+            <p id="message" aria-live="polite"></p>
+        </section>
+
+        <section class="reference-section">
+            <h2>📚 Simple Prompt Reference</h2>
+
+            <div class="reference-grid">
+                <div class="reference-card">
+                    <h3>Role</h3>
+                    <p>Who should the AI act as?</p>
+                    <small>Example: Act as a teacher.</small>
+                </div>
+
+                <div class="reference-card">
+                    <h3>Task</h3>
+                    <p>What should the AI do?</p>
+                    <small>Example: Explain cloud computing.</small>
+                </div>
+
+                <div class="reference-card">
+                    <h3>Context</h3>
+                    <p>What background is needed?</p>
+                    <small>Example: For first-year students.</small>
+                </div>
+
+                <div class="reference-card">
+                    <h3>Constraints</h3>
+                    <p>What rules should be followed?</p>
+                    <small>Example: Use simple English.</small>
+                </div>
+
+                <div class="reference-card">
+                    <h3>Output Format</h3>
+                    <p>How should the answer look?</p>
+                    <small>Example: Bullet points or table.</small>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with ❤️ for College Students | AI Prompt Generator</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
